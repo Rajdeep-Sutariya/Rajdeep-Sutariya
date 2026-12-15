@@ -1,15 +1,15 @@
-## Rajdeep Sutariya — Data & Business Analyst
+## Rajdeep Sutariya — Data Scientist · Machine Learning
 
 I spent 5 years in store operations at a large national grocery retailer, working on replenishment, shrink and markdowns.
-Now I turn that kind of operational data into forecasts, SQL reports and dashboards that tell managers what to order, cut or fix.
+Now I build machine learning models that predict demand, flag anomalies and support decisions, and I ship them as working apps.
 
-**Open to:** Data Analyst · Business Analyst · BI Analyst roles in Halifax or remote (Canada)
+**Open to:** Data Scientist · Machine Learning Engineer · Data Analyst roles in Halifax or remote (Canada)
 
 ### What I do
 
-- **Cut waste in inventory decisions.** I forecast demand by day type and turn it into delivery plans that reduce shrink and markdowns without losing sales.
-- **Find problems early in operational data.** I flag unusual activity (network traffic, sales, stock) so teams can act before it costs money.
-- **Give decision-makers answers they can use.** I write SQL, define KPIs and build dashboards that answer one business question clearly.
+- **Forecast demand.** I build time-series and day-type models that drive inventory decisions.
+- **Detect anomalies and classify.** I train scikit-learn models and judge them on recall and precision, not only accuracy.
+- **Ship models as tools.** I wrap models in Flask apps that someone without code can use.
 
 ### Featured projects
 
