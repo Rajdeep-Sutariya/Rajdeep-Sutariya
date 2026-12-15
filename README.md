@@ -1,6 +1,6 @@
 ## Rajdeep Sutariya — Data & Business Analyst
 
-I spent 6 months in store operations at a large national grocery retailer, working on replenishment, shrink and markdowns.
+I spent 5 years in store operations at a large national grocery retailer, working on replenishment, shrink and markdowns.
 Now I turn that kind of operational data into forecasts, SQL reports and dashboards that tell managers what to order, cut or fix.
 
 **Open to:** Data Analyst · Business Analyst · BI Analyst roles in Halifax or remote (Canada)
