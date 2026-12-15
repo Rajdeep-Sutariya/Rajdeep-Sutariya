@@ -1,18 +1,37 @@
-## Hi, I'm Rajdeep 👋
+## Rajdeep Sutariya — Data & Business Analyst
 
-**Data & Business Analyst.** I turn raw operational data into clear answers: cleaning it, finding the patterns that matter, and putting the results in front of decision-makers as dashboards and simple tools.
+I spent 6 months in store operations at a large national grocery retailer, working on replenishment, shrink and markdowns.
+Now I turn that kind of operational data into forecasts, SQL reports and dashboards that tell managers what to order, cut or fix.
 
-- 📊 **Focus:** business analytics, data cleaning, KPI analysis, demand forecasting, predictive models that support decisions
-- 🛠️ **Tools:** Python (pandas, NumPy, scikit-learn), SQL (SQLite / SQLAlchemy), Matplotlib, Seaborn, Chart.js, Flask
-- 🌱 **Currently:** building new analytics projects with SQL and dashboards
+**Open to:** Data Analyst · Business Analyst · BI Analyst roles in Halifax or remote (Canada)
 
-### 📁 Featured projects
+### What I do
 
-| Project | Business question | Result | Stack |
+- **Cut waste in inventory decisions.** I forecast demand by day type and turn it into delivery plans that reduce shrink and markdowns without losing sales.
+- **Find problems early in operational data.** I flag unusual activity (network traffic, sales, stock) so teams can act before it costs money.
+- **Give decision-makers answers they can use.** I write SQL, define KPIs and build dashboards that answer one business question clearly.
+
+### Featured projects
+
+| Project | Business question | Tools | Result |
 |---|---|---|---|
-| [**Fresh Meat Replenishment Optimization**](https://github.com/Rajdeep-Sutariya/fresh-meat-replenishment-optimization) | How much fresh meat should each store receive on weekdays, weekends and long weekends to cut shrink and markdowns without losing sales? | Day-type demand forecast and truck-by-truck delivery plan for 8 stores x 60 products; in a 13-week hold-out, **shrink −43%, markdowns −23%, gross profit +39%** with sales held | Python, pandas, SQL (SQLite), Matplotlib |
-| [**Telewire Network Analytics**](https://github.com/Rajdeep-Sutariya/telewire-network-analytics) | Which LTE cells and time slots show unusual traffic, so operations can act early? | Flags unusual periods with **98% accuracy / 95.7% recall** across 36.8K records and 33 cells; finds that unusual traffic rises from 15:00 to 23:00 | Python, pandas, scikit-learn, Flask, Chart.js |
-| [**Disease Prediction**](https://github.com/Rajdeep-Sutariya/Disease-Prediction) | Which condition best matches a set of symptoms, and who can the user contact next? | Predicts 41 conditions from 132 symptoms; doctor and lab directory backed by SQL | Python, scikit-learn, Flask, SQLite |
+| [Fresh Meat Replenishment Optimization](https://github.com/Rajdeep-Sutariya/fresh-meat-replenishment-optimization) | How much fresh meat should each store get on weekdays, weekends and long weekends? | Python, pandas, SQL (SQLite), Matplotlib | Simulated 13-week hold-out, 8 stores × 60 products: shrink −43%, markdowns −23%, gross profit +39%, sales held |
+| [LTE Traffic Anomaly Detection](https://github.com/Rajdeep-Sutariya/lte-traffic-anomaly-detection) | Which cells and time slots show unusual traffic, so operations can act early? | Python, scikit-learn, Flask, Chart.js | 98% accuracy, 95.7% recall on 36.8K records across 33 cells; unusual traffic rises 15:00–23:00 |
+| [Symptom-Based Disease Prediction](https://github.com/Rajdeep-Sutariya/symptom-disease-prediction) | Which condition best matches a set of symptoms? | Python, scikit-learn, Flask, SQLite | 41 conditions from 132 symptoms; doctor and lab directory backed by SQL |
 
-### 🤝 Connect
-Open to Data Analyst and Business Analyst roles. Reach out through the links on my profile.
+<!-- LATEST-PROJECTS:START -->
+<!-- This section is updated automatically every week. -->
+<!-- LATEST-PROJECTS:END -->
+
+### Tech stack
+
+| Area | Tools |
+|---|---|
+| Analysis | Python, pandas, NumPy, Jupyter |
+| BI / Viz | Matplotlib, Seaborn, Chart.js |
+| Data | SQL (SQLite, SQLAlchemy), Excel, CSV/ETL pipelines |
+| ML | scikit-learn (classification, anomaly detection), demand forecasting |
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/rajdeepkumarsutariya) · [rajdeep.sr73@gmail.com](mailto:rajdeep.sr73@gmail.com) · Halifax, NS
