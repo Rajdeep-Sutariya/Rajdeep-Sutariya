@@ -20,7 +20,11 @@ Now I turn that kind of operational data into forecasts, SQL reports and dashboa
 | [Symptom-Based Disease Prediction](https://github.com/Rajdeep-Sutariya/symptom-disease-prediction) | Which condition best matches a set of symptoms? | Python, scikit-learn, Flask, SQLite | 41 conditions from 132 symptoms; doctor and lab directory backed by SQL |
 
 <!-- LATEST-PROJECTS:START -->
-<!-- This section is updated automatically every week. -->
+### Latest projects
+
+- [symptom-disease-prediction](https://github.com/Rajdeep-Sutariya/symptom-disease-prediction) — Predicts 41 conditions from 132 symptoms with a decision tree, plus a SQLite-backed doctor and lab directory. Python, scikit-learn, Flask. _(updated 2026-12-15)_
+- [lte-traffic-anomaly-detection](https://github.com/Rajdeep-Sutariya/lte-traffic-anomaly-detection) — Flags unusual LTE cell traffic with 98% accuracy and 95.7% recall across 33 cells; unusual traffic peaks 15:00-23:00. Python, scikit-learn, Flask. _(updated 2026-12-15)_
+- [fresh-meat-replenishment-optimization](https://github.com/Rajdeep-Sutariya/fresh-meat-replenishment-optimization) — Fresh meat demand forecast and delivery plan for 8 stores. In a simulated 13-week hold-out: shrink -43%, markdowns -23%, gross profit +39%. _(updated 2026-12-15)_
 <!-- LATEST-PROJECTS:END -->
 
 ### Tech stack
