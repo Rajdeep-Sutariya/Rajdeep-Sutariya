@@ -1,0 +1,58 @@
+name: Sync Power BI dashboard spotlight
+
+# Keeps the "Spotlight: Fresh Meat Power BI Dashboard" section of README.md
+# in step with the dashboard project's latest build.
+# It commits only when the numbers, model counts or summary image changed.
+on:
+  # Right away, when the dashboard project's build sends a signal (needs the
+  # PROFILE_REPO_TOKEN secret in that repo; see its build workflow).
+  repository_dispatch:
+    types: [powerbi-dashboard-updated]
+  # Daily safety net in case a signal is missed. Does nothing if nothing changed.
+  schedule:
+    - cron: "41 9 * * *"   # 09:41 UTC
+  # When this sync itself is changed.
+  push:
+    branches: [main]
+    paths:
+      - ".github/scripts/sync_powerbi_dashboard.py"
+      - ".github/workflows/sync-powerbi-dashboard.yml"
+  # By hand from the Actions tab.
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-readme
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Rebuild the dashboard spotlight
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+        run: python .github/scripts/sync_powerbi_dashboard.py
+
+      - name: Commit if README changed
+        run: |
+          if git diff --quiet README.md; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "Sync Power BI dashboard spotlight"
+          git pull --rebase --quiet
+          git push

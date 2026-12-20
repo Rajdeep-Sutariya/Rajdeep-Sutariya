@@ -32,9 +32,10 @@ Now I turn that kind of data into SQL reports, forecasts and machine learning mo
 | Area | Tools |
 |---|---|
 | Analysis | Python, pandas, NumPy, Jupyter |
-| BI / Viz | Matplotlib, Seaborn, Chart.js |
+| BI / Viz | Power BI (DAX, Power Query, star-schema modeling), Matplotlib, Seaborn, Chart.js |
 | Data | SQL (SQLite, SQLAlchemy), Excel, CSV/ETL pipelines |
 | ML | scikit-learn (classification, anomaly detection), demand forecasting |
+| Automation | Git, GitHub Actions (data checks, report validation, scheduled updates) |
 
 ### Contact
 
