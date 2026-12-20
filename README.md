@@ -5,6 +5,23 @@ Now I turn that kind of data into SQL reports, forecasts and machine learning mo
 
 **Open to:** Data Analyst · Business Analyst · BI Analyst roles in Halifax or remote (Canada)
 
+<!-- POWERBI-DASHBOARD:START -->
+### Spotlight: Fresh Meat Power BI Dashboard
+
+<a href="https://github.com/Rajdeep-Sutariya/fresh-meat-powerbi-dashboard"><img src="https://raw.githubusercontent.com/Rajdeep-Sutariya/fresh-meat-powerbi-dashboard/main/docs/img/summary-card.png?v=b046148" width="720" alt="Dashboard summary: the Saturday truck causes most of the meat waste; a forecast-based plan cuts shrink in a 13-week test"></a>
+
+**Business question:** where does a grocery meat department lose money, and how much would a better delivery plan save?
+
+- **Finding:** 18.3% of packs from the Saturday truck were written off, against 2.5–3.3% on other days.
+- **13-week test of a forecast-based plan:** shrink −42.7%, markdowns −23.0%, gross profit +38.8%, sales +0.4%. The report shows the trade-off on the same page: empty-shelf days 5.9% → 6.7%.
+- **Built with:** Power BI, DAX (31 measures), Power Query, a star-schema model (11 tables), 4 report pages, and GitHub Actions that check every total and validate the report files.
+- **Data:** simulated sales for 8 stores and 60 products over 50 weeks, priced with real Canadian shelf prices.
+
+[Open the project](https://github.com/Rajdeep-Sutariya/fresh-meat-powerbi-dashboard) · [See the dashboard](https://github.com/Rajdeep-Sutariya/fresh-meat-powerbi-dashboard#the-dashboard)
+
+<sub>This section updates itself from the project's latest build.</sub>
+<!-- POWERBI-DASHBOARD:END -->
+
 ### What I do
 
 - **Forecast demand.** I build time-series and day-type models that drive inventory decisions.
@@ -15,6 +32,7 @@ Now I turn that kind of data into SQL reports, forecasts and machine learning mo
 
 | Project | Business question | Tools | Result |
 |---|---|---|---|
+| [Fresh Meat Power BI Dashboard](https://github.com/Rajdeep-Sutariya/fresh-meat-powerbi-dashboard) | Where does a meat department lose money, and what would a better delivery plan save? | Power BI, DAX, Power Query, GitHub Actions | 4-page report, 31 DAX measures; Saturday truck drives most waste; plan cuts shrink 42.7% in a 13-week test |
 | [Fresh Meat Replenishment Optimization](https://github.com/Rajdeep-Sutariya/fresh-meat-replenishment-optimization) | How much fresh meat should each store get on weekdays, weekends and long weekends? | Python, pandas, SQL (SQLite), Matplotlib | Simulated 13-week hold-out, 8 stores × 60 products: shrink −43%, markdowns −23%, gross profit +39%, sales held |
 | [LTE Traffic Anomaly Detection](https://github.com/Rajdeep-Sutariya/lte-traffic-anomaly-detection) | Which cells and time slots show unusual traffic, so operations can act early? | Python, scikit-learn, Flask, Chart.js | 98% accuracy, 95.7% recall on 36.8K records across 33 cells; unusual traffic rises 15:00–23:00 |
 | [Symptom-Based Disease Prediction](https://github.com/Rajdeep-Sutariya/symptom-disease-prediction) | Which condition best matches a set of symptoms? | Python, scikit-learn, Flask, SQLite | 41 conditions from 132 symptoms; doctor and lab directory backed by SQL |
