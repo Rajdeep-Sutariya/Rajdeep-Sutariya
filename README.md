@@ -7,7 +7,9 @@ Now I turn that kind of data into SQL reports, forecasts and machine learning mo
 
 ### Spotlight: Refund Fraud Intelligence
 
-<a href="https://github.com/Rajdeep-Sutariya/refund-fraud-intelligence"><img src="https://raw.githubusercontent.com/Rajdeep-Sutariya/refund-fraud-intelligence/main/docs/img/page1-overview.png" width="720" alt="Report overview: refunds take 3.2% of gross profit; 10% of claims are confirmed abuse and cost 14% of refund dollars"></a>
+**[Try the interactive dashboard](https://rajdeep-sutariya.github.io/refund-fraud-intelligence/)**: set your own review costs and see how much refund abuse you would stop. No sign-in needed.
+
+<a href="https://rajdeep-sutariya.github.io/refund-fraud-intelligence/"><img src="https://raw.githubusercontent.com/Rajdeep-Sutariya/refund-fraud-intelligence/main/docs/img/dashboard.png" width="720" alt="Interactive dashboard: three sliders set claims reviewed per week, review cost and goodwill cost, and the page shows the net savings"></a>
 
 **Business question:** which "missing", "expired" or "broken" refund claims are false, and how do you stop them without punishing honest customers?
 
@@ -17,7 +19,7 @@ Now I turn that kind of data into SQL reports, forecasts and machine learning mo
 - **Built with:** Python, dbt and DuckDB, LightGBM, forecasting, a local language model that writes case notes, a scoring API, and a 7-page Power BI report.
 - **Data:** simulated claims for six fictional companies, shaped by real Statistics Canada sales, with Canadian Anti-Fraud Centre reports and food recalls analysed alongside.
 
-[Open the project](https://github.com/Rajdeep-Sutariya/refund-fraud-intelligence) · [See the report](https://github.com/Rajdeep-Sutariya/refund-fraud-intelligence#the-power-bi-report)
+[Live dashboard](https://rajdeep-sutariya.github.io/refund-fraud-intelligence/) · [Open the project](https://github.com/Rajdeep-Sutariya/refund-fraud-intelligence) · [See the report](https://github.com/Rajdeep-Sutariya/refund-fraud-intelligence#the-power-bi-report)
 
 <!-- POWERBI-DASHBOARD:START -->
 ### Spotlight: Fresh Meat Power BI Dashboard
@@ -46,7 +48,7 @@ Now I turn that kind of data into SQL reports, forecasts and machine learning mo
 
 | Project | Business question | Tools | Result |
 |---|---|---|---|
-| [Refund Fraud Intelligence](https://github.com/Rajdeep-Sutariya/refund-fraud-intelligence) | Which refund claims are false, and what is it worth to check them? | Python, dbt, DuckDB, LightGBM, FastAPI, local LLM, Power BI | Simulated claims, real Canadian retail data: keeps about 46% of abuse losses; about 2% of honest claims get a second look |
+| [Refund Fraud Intelligence](https://github.com/Rajdeep-Sutariya/refund-fraud-intelligence) ([live dashboard](https://rajdeep-sutariya.github.io/refund-fraud-intelligence/)) | Which refund claims are false, and what is it worth to check them? | Python, dbt, DuckDB, LightGBM, FastAPI, local LLM, Power BI | Simulated claims, real Canadian retail data: keeps about 46% of abuse losses; about 2% of honest claims get a second look |
 | [Fresh Meat Power BI Dashboard](https://github.com/Rajdeep-Sutariya/fresh-meat-powerbi-dashboard) | Where does a meat department lose money, and what would a better delivery plan save? | Power BI, DAX, Power Query, GitHub Actions | 4-page report, 31 DAX measures; Saturday truck drives most waste; plan cuts shrink 42.7% in a 13-week test |
 | [Fresh Meat Replenishment Optimization](https://github.com/Rajdeep-Sutariya/fresh-meat-replenishment-optimization) | How much fresh meat should each store get on weekdays, weekends and long weekends? | Python, pandas, SQL (SQLite), Matplotlib | Simulated 13-week hold-out, 8 stores × 60 products: shrink −43%, markdowns −23%, gross profit +39%, sales held |
 | [LTE Traffic Anomaly Detection](https://github.com/Rajdeep-Sutariya/lte-traffic-anomaly-detection) | Which cells and time slots show unusual traffic, so operations can act early? | Python, scikit-learn, Flask, Chart.js | 98% accuracy, 95.7% recall on 36.8K records across 33 cells; unusual traffic rises 15:00–23:00 |
