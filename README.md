@@ -3,7 +3,7 @@
 I spent 5 years in store operations at a large national grocery retailer, working on replenishment, shrink and markdowns.
 Now I turn that kind of data into SQL reports, forecasts and machine learning models that tell managers what to order, cut or fix. Next goal: data science and AI engineering.
 
-**Open to:** Data Analyst · Business Analyst · BI Analyst roles in Halifax or remote (Canada)
+**Open to:** Data Scientist · Data Engineer · Data Analyst · Business Analyst · BI Analyst roles in Halifax or remote (Canada)
 
 ### Spotlight: Refund Fraud Intelligence
 
@@ -66,9 +66,10 @@ Now I turn that kind of data into SQL reports, forecasts and machine learning mo
 |---|---|
 | Analysis | Python, pandas, NumPy, Jupyter |
 | BI / Viz | Power BI (DAX, Power Query, star-schema modeling), Matplotlib, Seaborn, Chart.js |
-| Data | SQL (SQLite, SQLAlchemy), Excel, CSV/ETL pipelines |
-| ML | scikit-learn (classification, anomaly detection), demand forecasting |
-| Automation | Git, GitHub Actions (data checks, report validation, scheduled updates) |
+| Data engineering | SQL (DuckDB, SQLite, SQLAlchemy), dbt, Parquet, Excel, CSV/ETL pipelines |
+| ML | scikit-learn, LightGBM (classification, anomaly detection, clustering), statsmodels (forecasting) |
+| AI / Serving | Local language models (Qwen2.5 with llama.cpp), FastAPI, Flask |
+| Automation | Git, pytest, GitHub Actions (data checks, report validation, scheduled updates) |
 
 ### Contact
 
