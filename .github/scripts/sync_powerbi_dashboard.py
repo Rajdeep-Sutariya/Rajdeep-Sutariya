@@ -32,6 +32,7 @@ END = "<!-- POWERBI-DASHBOARD:END -->"
 IMAGE_PATH = "docs/img/summary-card.png"
 
 REPO_URL = f"https://github.com/{OWNER}/{REPO}"
+LIVE_URL = f"https://{OWNER.lower()}.github.io/{REPO}/"
 RAW = f"https://raw.githubusercontent.com/{OWNER}/{REPO}/{BRANCH}"
 API = f"https://api.github.com/repos/{OWNER}/{REPO}"
 
@@ -117,6 +118,10 @@ def build_block(k, m, img):
         "Dashboard summary: the Saturday truck causes most of the meat waste; "
         "a forecast-based plan cuts shrink in a 13-week test"
     )
+    live = (
+        f"**[Try the interactive dashboard]({LIVE_URL})**: pick a store and see where its meat waste "
+        "comes from and what to order next. No sign-in needed."
+    )
     question = (
         "**Business question:** where does a grocery meat department lose money, "
         "and how much would a better delivery plan save?"
@@ -140,12 +145,14 @@ def build_block(k, m, img):
         f"- **Data:** simulated sales for {k['stores']} stores and {k['products']} products "
         f"over {k['weeks']} weeks, priced with real Canadian shelf prices."
     )
-    links = f"[Open the project]({REPO_URL}) · [See the dashboard]({REPO_URL}#the-dashboard)"
+    links = f"[Live dashboard]({LIVE_URL}) · [Open the project]({REPO_URL}) · [See the report]({REPO_URL}#the-dashboard)"
     return "\n".join([
         START,
         "### Spotlight: Fresh Meat Power BI Dashboard",
         "",
-        f'<a href="{REPO_URL}"><img src="{image}" width="720" alt="{alt}"></a>',
+        live,
+        "",
+        f'<a href="{LIVE_URL}"><img src="{image}" width="720" alt="{alt}"></a>',
         "",
         question,
         "",
@@ -163,7 +170,7 @@ def build_block(k, m, img):
 
 def build_row(k, m):
     return (
-        f"| [Fresh Meat Power BI Dashboard]({REPO_URL}) "
+        f"| [Fresh Meat Power BI Dashboard]({REPO_URL}) ([live dashboard]({LIVE_URL})) "
         "| Where does a meat department lose money, and what would a better delivery plan save? "
         "| Power BI, DAX, Power Query, GitHub Actions "
         f"| {m['pages']}-page report, {m['measures']} DAX measures; Saturday truck drives most waste; "
